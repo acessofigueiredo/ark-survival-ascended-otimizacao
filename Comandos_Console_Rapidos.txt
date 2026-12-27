@@ -1,0 +1,19 @@
+========================================================================
+COMANDOS DE CONSOLE PARA ARK: SURVIVAL ASCENDED (Aperte ~ ou ' no jogo)
+========================================================================
+
+OBS: O Engine_SystemSettings.ini JA aplica o modo equilibrado ao abrir
+o jogo. Use os comandos abaixo apenas se quiser alternar o perfil na hora
+ou se algum servidor sobrescrever alguma configuracao.
+
+--- MODO FLUIDO + BONITO (Equilibrado - 8GB VRAM) ---
+r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | grass.sizeScale 0.5 | grass.densityScale 0.5 | r.Streaming.PoolSize 3072 | r.Shadow.Virtual.SMRT.RayCountDirectional 2
+
+--- MODO FPS MAXIMO (Bases gigantes / Bosses / PvP) ---
+r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | grass.sizeScale 0 | grass.densityScale 0 | r.ShadowQuality 0 | r.Streaming.PoolSize 3072 | r.Nanite.MaxPixelsPerEdge 3
+
+--- REATIVAR NUVENS E NEVOA (Se sentir falta da atmosfera) ---
+r.VolumetricCloud 1 | r.VolumetricFog 1 | r.Fog 1
+
+--- MOSTRAR FPS NA TELA ---
+stat fps
